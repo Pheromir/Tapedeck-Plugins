@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a broken plugin, failed recording, missing chat or catalog issue.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: plugin
+    attributes:
+      label: Plugin
+      options:
+        - Chaturbate
+        - Stripchat
+        - CamSoda
+        - CAM4
+        - BongaCams
+        - MyFreeCams
+        - Catalog / Install
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Plugin & Tapedeck version
+      placeholder: "e.g. stripchat 1.0.1, Tapedeck 0.3.0 (Docker linux/amd64)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Room status / online detection
+        - Video recording / HLS quality
+        - Live chat / tips
+        - Paid show / session cookie
+        - Proxy
+        - Install / update
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and how to reproduce it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Paste relevant Tapedeck or plugin log lines. Remove any cookies, tokens, passcodes or proxy credentials first.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed all cookies, session tokens, passcodes and proxy credentials from this report.
+          required: true

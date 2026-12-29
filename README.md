@@ -1,34 +1,104 @@
-# Tapedeck Plugins
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <img alt="Tapedeck Plugins" src="assets/banner-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mindus1/tapedeck"><img alt="Tapedeck 0.2.0+" src="https://img.shields.io/badge/Tapedeck-0.2.0%2B-1f2937?style=flat-square" /></a>
+  <img alt="Linux x86_64 and arm64" src="https://img.shields.io/badge/Linux-x86__64%20%7C%20arm64-1f2937?style=flat-square" />
+  <img alt="6 plugins" src="https://img.shields.io/badge/Plugins-6-1f2937?style=flat-square" />
+  <a href="https://github.com/Pheromir/Tapedeck-Plugins/issues"><img alt="GitHub Issues" src="https://img.shields.io/github/issues/Pheromir/Tapedeck-Plugins?style=flat-square&color=ef4444" /></a>
+</p>
 
 Third-party extensions for [Tapedeck](https://github.com/Mindus1/tapedeck), the self-hosted stream recorder. This repository holds the install guide and the public issue tracker for the plugins distributed through the catalog below.
 
 ## Install
 
-You need Tapedeck 0.2.0 or later on Linux (`x86_64` or `arm64`, such as the Docker image). Live chat requires a Tapedeck version with extension chat support.
+Copy the catalog URL:
+
+```text
+https://tapedeck-catalog.pheromir.workers.dev/catalog.json
+```
 
 1. In Tapedeck, open **Settings › Extensions**.
-2. Under **Catalogs**, add `https://tapedeck-catalog.pheromir.workers.dev/catalog.json`.
+2. Under **Catalogs**, paste the URL above and add it.
 3. Under **Available**, install the plugins you want.
 
-Updates show up in the same place and apply without restarting Tapedeck.
+> [!TIP]
+> Updates appear in the same place and apply without restarting Tapedeck. You need Tapedeck 0.2.0 or later on Linux (`x86_64` or `arm64`, such as the Docker image); live chat requires a Tapedeck version with extension chat support.
 
 ## Included plugins
 
-Every plugin records public rooms, viewer counts, room titles and live chat without an account, and supports an optional HTTP or SOCKS5 proxy. Optional session cookies or tokens unlock paid shows that your logged-in account already has access to, and mark transitions between public and paid modes as chapters.
+Every plugin records public rooms, room titles, viewer counts and live chat without an account, and supports an optional HTTP or SOCKS5 proxy. Optional session cookies or credentials unlock paid shows that your logged-in account already has access to, and mark switches between public and paid modes as chapters.
 
-| Plugin | Channel format examples | Optional cookie / token |
-|---|---|---|
-| Chaturbate (18+) | `cb:username`, `https://chaturbate.com/username` | `sessionid` cookie for ticket, group or private shows your account can access |
-| Stripchat (18+) | `sc:username`, `https://stripchat.com/username` | `stripchat_com_sessionId` cookie for ticket, group or private shows your account can access |
-| CamSoda (18+) | `cs:username`, `https://camsoda.com/username` | Session cookie for paid shows your account can access |
-| CAM4 (18+) | `c4:username`, `https://cam4.com/username` | Session cookie for paid shows your account can access |
-| BongaCams (18+) | `bc:username`, `https://bongacams.com/username` | `bonga20120608` cookie for private, group or ticket shows your account can access |
-| MyFreeCams (18+) | `mfc:username`, `https://app.myfreecams.com/room/username` | `username:passcode` cookies for Club Shows your account has access to (per-minute shows are never joined automatically) |
+<table>
+  <thead>
+    <tr>
+      <th>Plugin</th>
+      <th>Channel formats</th>
+      <th>Qualities</th>
+      <th>Optional paid-show auth</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="assets/icons/chaturbate.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>Chaturbate</strong> <sub>18+</sub></td>
+      <td><code>cb:user</code><br /><code>chaturbate.com/user</code></td>
+      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>sessionid</code> cookie (ticket/hidden, private, spy, password shows and age-gated titles)</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/stripchat.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>Stripchat</strong> <sub>18+</sub></td>
+      <td><code>sc:user</code><br /><code>stripchat.com/user</code></td>
+      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>stripchat_com_sessionId</code> cookie (ticket, group or private shows)</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/camsoda.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>CamSoda</strong> <sub>18+</sub></td>
+      <td><code>cs:user</code><br /><code>camsoda.com/user</code></td>
+      <td><code>144p</code> to <code>1080p</code></td>
+      <td><code>www_cs_session</code> cookie (ticket/limited, group, spy or private shows)</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/cam4.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>CAM4</strong> <sub>18+</sub></td>
+      <td><code>c4:user</code><br /><code>cam4.com/user</code></td>
+      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>cam4_SESSION_ID</code> cookie (private or group shows)</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/bongacams.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>BongaCams</strong> <sub>18+</sub></td>
+      <td><code>bc:user</code><br /><code>bongacams.com/user</code></td>
+      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>bonga20120608</code> cookie (private, full private, group or ticket shows and private chat)</td>
+    </tr>
+    <tr>
+      <td><img src="assets/icons/myfreecams.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>MyFreeCams</strong> <sub>18+</sub></td>
+      <td><code>mfc:user</code><br /><code>app.myfreecams.com/room/user</code></td>
+      <td><code>180p</code> to <code>1080p</code></td>
+      <td><code>username:passcode</code> cookies (Club Shows only; per-minute Private/Group shows are never joined automatically)</td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+<summary>Where to find optional session cookies</summary>
+
+1. Log in to the site in your browser.
+2. Open Developer Tools (`F12`), go to **Application › Cookies** (Chromium) or **Storage › Cookies** (Firefox), and select the site domain.
+3. Copy the cookie value listed in the table above (for MyFreeCams, combine the `username` and `passcode` cookie values as `username:passcode`, or paste a `Cookie` header containing both).
+4. Paste it into the plugin's setting inside Tapedeck (**Settings › Extensions**). The cookie stays valid until you log out in that browser.
+
+</details>
 
 ## Issues and feedback
 
-Use the [Issues](https://github.com/Pheromir/Tapedeck-Plugins/issues) tab for bug reports, broken sites or requests for additional platforms.
+- [Report a bug](https://github.com/Pheromir/Tapedeck-Plugins/issues/new?template=bug_report.yml) for broken rooms, failed recordings, missing chat or catalog errors.
+- [Request a platform](https://github.com/Pheromir/Tapedeck-Plugins/issues/new?template=platform_request.yml) if you would like support for another site.
 
-When reporting a bug, include the plugin name and version, your Tapedeck version, and the relevant log output. Remove any cookies, session tokens, passcodes or proxy credentials before posting logs.
+> [!WARNING]
+> Never paste cookies, session tokens, passcodes or proxy credentials into public issues or log excerpts.
 
-These plugins are unofficial and are not affiliated with Tapedeck or any of the listed services.
+<sub>These plugins are unofficial and are not affiliated with Tapedeck or any of the listed services.</sub>

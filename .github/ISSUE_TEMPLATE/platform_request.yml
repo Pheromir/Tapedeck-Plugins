@@ -1,0 +1,19 @@
+name: Platform request
+description: Suggest an additional streaming platform to support as a Tapedeck plugin.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Platform name & URL
+      placeholder: "e.g. ExampleCams (https://example.com)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Anything helpful to know (public streams without login, live chat, paid show modes, regional restrictions).
+    validations:
+      required: false
