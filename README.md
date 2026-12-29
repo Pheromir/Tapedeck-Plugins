@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img alt="Tapedeck Plugins" src="assets/banner-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://tapedeck-catalog.pheromir.workers.dev/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://tapedeck-catalog.pheromir.workers.dev/banner-light.svg" />
+    <img alt="Tapedeck Plugins" src="https://tapedeck-catalog.pheromir.workers.dev/banner-dark.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/Mindus1/tapedeck"><img alt="Tapedeck 0.2.0+" src="https://img.shields.io/badge/Tapedeck-0.2.0%2B-1f2937?style=flat-square" /></a>
   <img alt="Linux x86_64 and arm64" src="https://img.shields.io/badge/Linux-x86__64%20%7C%20arm64-1f2937?style=flat-square" />
-  <img alt="6 plugins" src="https://img.shields.io/badge/Plugins-6-1f2937?style=flat-square" />
+  <img alt="Plugins" src="https://tapedeck-catalog.pheromir.workers.dev/badge-plugins.svg" />
   <a href="https://github.com/Pheromir/Tapedeck-Plugins/issues"><img alt="GitHub Issues" src="https://img.shields.io/github/issues/Pheromir/Tapedeck-Plugins?style=flat-square&color=ef4444" /></a>
 </p>
 
