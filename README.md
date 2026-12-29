@@ -37,7 +37,7 @@ Every plugin records public rooms, room titles, viewer counts and live chat with
 <table>
   <thead>
     <tr>
-      <th></th>
+      <th align="center">Icon</th>
       <th align="left">Plugin</th>
       <th align="left">Channel formats</th>
       <th align="left">Qualities</th>
