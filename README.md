@@ -30,54 +30,61 @@ https://tapedeck-catalog.pheromir.workers.dev/catalog.json
 > [!TIP]
 > Updates appear in the same place and apply without restarting Tapedeck. You need Tapedeck 0.2.0 or later on Linux (`x86_64` or `arm64`, such as the Docker image); live chat requires a Tapedeck version with extension chat support.
 
-## Included plugins
+## Included plugins (18+)
 
 Every plugin records public rooms, room titles, viewer counts and live chat without an account, and supports an optional HTTP or SOCKS5 proxy. Optional session cookies or credentials unlock paid shows that your logged-in account already has access to, and mark switches between public and paid modes as chapters.
 
 <table>
   <thead>
     <tr>
-      <th>Plugin</th>
-      <th>Channel formats</th>
-      <th>Qualities</th>
-      <th>Optional paid-show auth</th>
+      <th></th>
+      <th align="left">Plugin</th>
+      <th align="left">Channel formats</th>
+      <th align="left">Qualities</th>
+      <th align="left">Optional paid-show auth</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><img src="assets/icons/chaturbate.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>Chaturbate</strong> <sub>18+</sub></td>
+      <td align="center"><img src="assets/icons/chaturbate.svg" width="20" height="20" alt="Chaturbate" /></td>
+      <td><strong>Chaturbate</strong></td>
       <td><code>cb:user</code><br /><code>chaturbate.com/user</code></td>
-      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>240p..1080p</code></td>
       <td><code>sessionid</code> cookie (ticket/hidden, private, spy, password shows and age-gated titles)</td>
     </tr>
     <tr>
-      <td><img src="assets/icons/stripchat.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>Stripchat</strong> <sub>18+</sub></td>
+      <td align="center"><img src="assets/icons/stripchat.svg" width="20" height="20" alt="Stripchat" /></td>
+      <td><strong>Stripchat</strong></td>
       <td><code>sc:user</code><br /><code>stripchat.com/user</code></td>
-      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>240p..1080p</code></td>
       <td><code>stripchat_com_sessionId</code> cookie (ticket, group or private shows)</td>
     </tr>
     <tr>
-      <td><img src="assets/icons/camsoda.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>CamSoda</strong> <sub>18+</sub></td>
+      <td align="center"><img src="assets/icons/camsoda.svg" width="20" height="20" alt="CamSoda" /></td>
+      <td><strong>CamSoda</strong></td>
       <td><code>cs:user</code><br /><code>camsoda.com/user</code></td>
-      <td><code>144p</code> to <code>1080p</code></td>
+      <td><code>144p..1080p</code></td>
       <td><code>www_cs_session</code> cookie (ticket/limited, group, spy or private shows)</td>
     </tr>
     <tr>
-      <td><img src="assets/icons/cam4.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>CAM4</strong> <sub>18+</sub></td>
+      <td align="center"><img src="assets/icons/cam4.svg" width="20" height="20" alt="CAM4" /></td>
+      <td><strong>CAM4</strong></td>
       <td><code>c4:user</code><br /><code>cam4.com/user</code></td>
-      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>240p..1080p</code></td>
       <td><code>cam4_SESSION_ID</code> cookie (private or group shows)</td>
     </tr>
     <tr>
-      <td><img src="assets/icons/bongacams.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>BongaCams</strong> <sub>18+</sub></td>
+      <td align="center"><img src="assets/icons/bongacams.svg" width="20" height="20" alt="BongaCams" /></td>
+      <td><strong>BongaCams</strong></td>
       <td><code>bc:user</code><br /><code>bongacams.com/user</code></td>
-      <td><code>240p</code> to <code>1080p</code></td>
+      <td><code>240p..1080p</code></td>
       <td><code>bonga20120608</code> cookie (private, full private, group or ticket shows and private chat)</td>
     </tr>
     <tr>
-      <td><img src="assets/icons/myfreecams.svg" width="20" height="20" alt="" align="absmiddle" />&nbsp; <strong>MyFreeCams</strong> <sub>18+</sub></td>
+      <td align="center"><img src="assets/icons/myfreecams.svg" width="20" height="20" alt="MyFreeCams" /></td>
+      <td><strong>MyFreeCams</strong></td>
       <td><code>mfc:user</code><br /><code>app.myfreecams.com/room/user</code></td>
-      <td><code>180p</code> to <code>1080p</code></td>
+      <td><code>180p..1080p</code></td>
       <td><code>username:passcode</code> cookies (Club Shows only; per-minute Private/Group shows are never joined automatically)</td>
     </tr>
   </tbody>
