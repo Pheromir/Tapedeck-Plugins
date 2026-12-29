@@ -32,7 +32,7 @@ https://tapedeck-catalog.pheromir.workers.dev/catalog.json
 
 ## Included plugins (18+)
 
-Every plugin records public rooms, room titles, viewer counts and live chat without an account, and supports an optional HTTP or SOCKS5 proxy. Optional session cookies or credentials unlock paid shows that your logged-in account already has access to, and mark switches between public and paid modes as chapters.
+Every plugin records public rooms, room titles, viewer counts and live chat without an account, and supports an optional HTTP or SOCKS5 proxy. With `best`, recordings capture the broadcaster's full source resolution (including `1440p` and `2160p` / 4K where streamed), or you can cap the height in Tapedeck. Optional session cookies or credentials unlock paid shows that your logged-in account already has access to, and mark switches between public and paid modes as chapters.
 
 <table>
   <thead>
@@ -49,42 +49,42 @@ Every plugin records public rooms, room titles, viewer counts and live chat with
       <td align="center"><img src="assets/icons/chaturbate.svg" width="20" height="20" alt="Chaturbate" /></td>
       <td><strong>Chaturbate</strong></td>
       <td><code>cb:user</code><br /><code>chaturbate.com/user</code></td>
-      <td><code>240p..1080p</code></td>
+      <td><code>240p..source</code><br /><sub>up to 2160p (4K)</sub></td>
       <td><code>sessionid</code> cookie (ticket/hidden, private, spy, password shows and age-gated titles)</td>
     </tr>
     <tr>
       <td align="center"><img src="assets/icons/stripchat.svg" width="20" height="20" alt="Stripchat" /></td>
       <td><strong>Stripchat</strong></td>
       <td><code>sc:user</code><br /><code>stripchat.com/user</code></td>
-      <td><code>240p..1080p</code></td>
+      <td><code>240p..source</code><br /><sub>up to 2160p (4K)</sub></td>
       <td><code>stripchat_com_sessionId</code> cookie (ticket, group or private shows)</td>
     </tr>
     <tr>
       <td align="center"><img src="assets/icons/camsoda.svg" width="20" height="20" alt="CamSoda" /></td>
       <td><strong>CamSoda</strong></td>
       <td><code>cs:user</code><br /><code>camsoda.com/user</code></td>
-      <td><code>144p..1080p</code></td>
+      <td><code>144p..source</code><br /><sub>up to 2160p (4K)</sub></td>
       <td><code>www_cs_session</code> cookie (ticket/limited, group, spy or private shows)</td>
     </tr>
     <tr>
       <td align="center"><img src="assets/icons/cam4.svg" width="20" height="20" alt="CAM4" /></td>
       <td><strong>CAM4</strong></td>
       <td><code>c4:user</code><br /><code>cam4.com/user</code></td>
-      <td><code>240p..1080p</code></td>
+      <td><code>240p..source</code><br /><sub>up to 2160p (4K)</sub></td>
       <td><code>cam4_SESSION_ID</code> cookie (private or group shows)</td>
     </tr>
     <tr>
       <td align="center"><img src="assets/icons/bongacams.svg" width="20" height="20" alt="BongaCams" /></td>
       <td><strong>BongaCams</strong></td>
       <td><code>bc:user</code><br /><code>bongacams.com/user</code></td>
-      <td><code>240p..1080p</code></td>
+      <td><code>240p..source</code><br /><sub>up to 2160p (4K)</sub></td>
       <td><code>bonga20120608</code> cookie (private, full private, group or ticket shows and private chat)</td>
     </tr>
     <tr>
       <td align="center"><img src="assets/icons/myfreecams.svg" width="20" height="20" alt="MyFreeCams" /></td>
       <td><strong>MyFreeCams</strong></td>
       <td><code>mfc:user</code><br /><code>app.myfreecams.com/room/user</code></td>
-      <td><code>180p..1080p</code></td>
+      <td><code>180p..source</code><br /><sub>up to 2160p (4K)</sub></td>
       <td><code>username:passcode</code> cookies (Club Shows only; per-minute Private/Group shows are never joined automatically)</td>
     </tr>
   </tbody>
