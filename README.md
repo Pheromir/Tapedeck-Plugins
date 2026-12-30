@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/Mindus1/tapedeck"><img alt="Tapedeck 0.2.0+" src="https://img.shields.io/badge/Tapedeck-0.2.0%2B-1f2937?style=flat-square" /></a>
   <img alt="Linux x86_64 and arm64" src="https://img.shields.io/badge/Linux-x86__64%20%7C%20arm64-1f2937?style=flat-square" />
+  <img alt="Windows x86_64" src="https://img.shields.io/badge/Windows-x86__64-1f2937?style=flat-square" />
   <img alt="Plugins" src="https://tapedeck-catalog.pheromir.workers.dev/badge-plugins.svg" />
   <a href="https://github.com/Pheromir/Tapedeck-Plugins/issues"><img alt="GitHub Issues" src="https://img.shields.io/github/issues/Pheromir/Tapedeck-Plugins?style=flat-square&color=ef4444" /></a>
 </p>
@@ -28,7 +29,7 @@ https://tapedeck-catalog.pheromir.workers.dev/catalog.json#key=ed25519:ewxPoSwZf
 3. Under **Available**, install the plugins you want.
 
 > [!TIP]
-> Updates appear in the same place and apply without restarting Tapedeck. You need Tapedeck 0.2.0 or later on Linux (`x86_64` or `arm64`, such as the Docker image); live chat requires a Tapedeck version with extension chat support.
+> Updates appear in the same place and apply without restarting Tapedeck. You need Tapedeck 0.2.0 or later on Linux (`x86_64` or `arm64`, such as the Docker image) or Windows (`x86_64`); live chat requires a Tapedeck version with extension chat support.
 >
 > **Catalog signature:** Every release in this catalog is signed with Ed25519 key `ed25519:ewxPoSwZffJjEWTEIzekpAZYgqxxDgdRaTgGtvr5a2w`. Newer Tapedeck versions verify the key automatically via the `#key=` fragment in the URL above and reject tampered catalogs or unsigned releases. Older Tapedeck versions ignore the `#key=` fragment and continue working normally.
 
