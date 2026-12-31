@@ -21,7 +21,7 @@ Third-party extensions for [Tapedeck](https://github.com/Mindus1/tapedeck), the 
 Copy the catalog URL (with the pinned signing key):
 
 ```text
-https://tapedeck-catalog.pheromir.workers.dev/catalog.json#key=ed25519:ewxPoSwZffJjEWTEIzekpAZYgqxxDgdRaTgGtvr5a2w
+https://tapedeck-catalog.pheromir.workers.dev/catalog.json#key=sha256:Cbr3yTKx9YluTEiFR564cNcOOSyFX7kxCdXWcrhKx_A
 ```
 
 1. In Tapedeck, open **Settings › Extensions**.
@@ -31,7 +31,7 @@ https://tapedeck-catalog.pheromir.workers.dev/catalog.json#key=ed25519:ewxPoSwZf
 > [!TIP]
 > Updates appear in the same place and apply without restarting Tapedeck. You need Tapedeck 0.2.0 or later on Linux (`x86_64` or `arm64`, such as the Docker image) or Windows (`x86_64`); live chat requires a Tapedeck version with extension chat support.
 >
-> **Catalog signature:** Every release in this catalog is signed with Ed25519 key `ed25519:ewxPoSwZffJjEWTEIzekpAZYgqxxDgdRaTgGtvr5a2w`. Newer Tapedeck versions verify the key automatically via the `#key=` fragment in the URL above and reject tampered catalogs or unsigned releases. Older Tapedeck versions ignore the `#key=` fragment and continue working normally.
+> **Catalog signature:** Every release in this catalog is signed with a post-quantum ML-DSA-65 key (fingerprint `sha256:Cbr3yTKx9YluTEiFR564cNcOOSyFX7kxCdXWcrhKx_A`, rotated from `ed25519:ewxPoSwZffJjEWTEIzekpAZYgqxxDgdRaTgGtvr5a2w` via `key_history`). Tapedeck `edge` (0.6.0+) verifies signatures automatically via the `#key=` fragment in the URL above and carries over existing installs from the previous Ed25519 key without manual action. Note: Tapedeck 0.4.0 and 0.5.0 do not support ML-DSA-65 yet and need an update to `edge` or 0.6.0+ to receive new catalog updates.
 
 ## Included plugins (18+)
 
