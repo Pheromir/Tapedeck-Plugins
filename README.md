@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ferrichrome/tapedeck"><img alt="Tapedeck 0.2.0+" src="https://img.shields.io/badge/Tapedeck-0.2.0%2B-1f2937?style=flat-square" /></a>
+  <a href="https://github.com/ferrichrome/tapedeck"><img alt="Tapedeck 0.6.0+ | edge" src="https://img.shields.io/badge/Tapedeck-0.6.0%2B%20%7C%20edge-1f2937?style=flat-square" /></a>
   <img alt="Linux x86_64 and arm64" src="https://img.shields.io/badge/Linux-x86__64%20%7C%20arm64-1f2937?style=flat-square" />
   <img alt="Windows x86_64" src="https://img.shields.io/badge/Windows-x86__64-1f2937?style=flat-square" />
   <img alt="Plugins" src="https://tapedeck-catalog.pheromir.workers.dev/badge-plugins.svg" />
@@ -29,7 +29,7 @@ https://tapedeck-catalog.pheromir.workers.dev/catalog.json#key=sha256:Cbr3yTKx9Y
 3. Under **Available**, install the plugins you want.
 
 > [!TIP]
-> Updates appear in the same place and apply without restarting Tapedeck. You need Tapedeck 0.2.0 or later on Linux (`x86_64` or `arm64`, such as the Docker image) or Windows (`x86_64`); live chat requires a Tapedeck version with extension chat support.
+> Updates appear in the same place and apply without restarting Tapedeck. You need Tapedeck `edge` (0.6.0 or later) on Linux (`x86_64` or `arm64`, such as the Docker image) or Windows (`x86_64`) to install and verify this ML-DSA-65 signed catalog.
 >
 > **Catalog signature:** Every release in this catalog is signed with a post-quantum ML-DSA-65 key (fingerprint `sha256:Cbr3yTKx9YluTEiFR564cNcOOSyFX7kxCdXWcrhKx_A`, rotated from `ed25519:ewxPoSwZffJjEWTEIzekpAZYgqxxDgdRaTgGtvr5a2w` via `key_history`). Tapedeck `edge` (0.6.0+) verifies signatures automatically via the `#key=` fragment in the URL above and carries over existing installs from the previous Ed25519 key without manual action. Note: Tapedeck 0.4.0 and 0.5.0 do not support ML-DSA-65 yet and need an update to `edge` or 0.6.0+ to receive new catalog updates.
 
