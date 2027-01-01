@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mindus1/tapedeck"><img alt="Tapedeck 0.2.0+" src="https://img.shields.io/badge/Tapedeck-0.2.0%2B-1f2937?style=flat-square" /></a>
+  <a href="https://github.com/ferrichrome/tapedeck"><img alt="Tapedeck 0.2.0+" src="https://img.shields.io/badge/Tapedeck-0.2.0%2B-1f2937?style=flat-square" /></a>
   <img alt="Linux x86_64 and arm64" src="https://img.shields.io/badge/Linux-x86__64%20%7C%20arm64-1f2937?style=flat-square" />
   <img alt="Windows x86_64" src="https://img.shields.io/badge/Windows-x86__64-1f2937?style=flat-square" />
   <img alt="Plugins" src="https://tapedeck-catalog.pheromir.workers.dev/badge-plugins.svg" />
   <a href="https://github.com/Pheromir/Tapedeck-Plugins/issues"><img alt="GitHub Issues" src="https://img.shields.io/github/issues/Pheromir/Tapedeck-Plugins?style=flat-square&color=ef4444" /></a>
 </p>
 
-Third-party extensions for [Tapedeck](https://github.com/Mindus1/tapedeck), the self-hosted stream recorder. This repository holds the install guide and the public issue tracker for the plugins distributed through the catalog below.
+Third-party extensions for [Tapedeck](https://github.com/ferrichrome/tapedeck), the self-hosted stream recorder. This repository holds the install guide and the public issue tracker for the plugins distributed through the catalog below.
 
 ## Install
 
