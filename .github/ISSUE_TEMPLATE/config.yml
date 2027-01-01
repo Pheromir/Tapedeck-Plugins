@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
   - name: Tapedeck core issues
-    url: https://github.com/Mindus1/tapedeck/issues
+    url: https://github.com/ferrichrome/tapedeck/issues
     about: Report bugs in Tapedeck itself (UI, player, Docker image or recorder) directly in the upstream repository.
